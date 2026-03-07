@@ -1,0 +1,27 @@
+{
+  "name": "chess-room-miniprogram",
+  "version": "1.0.0",
+  "description": "棋牌室预约管理系统 - 用户端小程序",
+  "main": "main.js",
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^3.0.0-4010520241114001",
+    "@dcloudio/uni-app-plus": "^3.0.0-4010520241114001",
+    "@dcloudio/uni-components": "^3.0.0-4010520241114001",
+    "vue": "^3.4.21",
+    "pinia": "2.1.7",
+    "luch-request": "^3.0.8",
+    "dayjs": "^1.11.10"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.4.8",
+    "@dcloudio/uni-automator": "^3.0.0-4010520241114001",
+    "@dcloudio/uni-cli-shared": "^3.0.0-4010520241114001",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-4010520241114001",
+    "vite": "^5.2.8",
+    "typescript": "^5.4.2"
+  }
+}

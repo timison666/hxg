@@ -1,0 +1,12 @@
+{
+  "title": "棋牌室预约管理系统",
+  "description": "单门店自助棋牌室预约管理系统用户端小程序",
+  "appId": "__UNI__YOUR_APPID",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": true
+  },
+  "projectname": "chess-room-miniprogram"
+}
